@@ -1,0 +1,1 @@
+1. I trained a model on Teachable Machine to tell me the difference between a mug from a water bottle. The mug scored 100 %. If I held them both up it confused the machine and only showed the mug still at 100% because out of the two the mug as the larger object.
